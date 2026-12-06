@@ -7,8 +7,8 @@ a 19-year-old B.Tech student. My main language is Hindi, but I also speak JavaSc
 
 ## Tech Stack
 
-**Core & Frameworks:** JavaScript, TypeScript, Node.js, Bun  
-**Databases:** PostgreSQL (preferred), MongoDB, SQLite, Redis, Supabase  
-**Tools:** Git, GitHub, npm, pnpm, docker.
+**Core & Frameworks:** JavaScript, TypeScript, Node.js, Bun  ,thoda sa zig and go, okish c and cpp
+**Databases:** PostgreSQL (preferred), MongoDB, SQLite, Redis, Supabase .
+**Tools:** Git, GitHub, npm, pnpm, docker,jira,sentry.
 
 ![Anime Quote Showcase](https://animequotes.uwuify.space/api?theme=jujutsu)
