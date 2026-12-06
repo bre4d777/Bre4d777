@@ -1,9 +1,7 @@
-[![GitHub WidgetBox](https://github-widgetbox.vercel.app/api/profile?username=bre4d777&data=followers,repositories,stars,commits&theme=viridescent)](https://github.com/bre4d777)
-
 a 19-year-old B.Tech student. My main language is Hindi, but I also speak JavaScript.
 
 **Discord:** `bre4d777`
-**Website?**: https://bre4d777.github.io
+**Website?**: https://prynshu.space
 
 ## Tech Stack
 
